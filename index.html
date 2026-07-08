@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clean Cut Barbershop — ukázkový web</title>
+<meta name="description" content="Ukázkový web pro moderní světlý barbershop — střihy, vousy a rodinné balíčky.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-title">Clean Cut</span>
+      <span class="logo-sub">barbershop</span>
+    </a>
+    <nav class="nav">
+      <a href="#o-nas">O nás</a>
+      <a href="#cenik">Ceník</a>
+      <a href="#rodina">Otec &amp; syn</a>
+      <a href="#poukazy">Poukazy</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="tel:+420000000000" class="btn btn-accent header-cta">📅 <span class="cta-text">Rezervovat</span></a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1611313151697-d626e818dddf?w=1400&q=70&auto=format&fit=crop" alt="Světlý moderní barbershop s černým křeslem" loading="eager">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="wrap hero-inner reveal">
+      <h1>Upravený vzhled,<br>sebejistý krok</h1>
+      <p class="hero-lead">Moderní barbershop, kde se o vás postaráme od prvního posezení — poctivé řemeslo bez zbytečného spěchu.</p>
+      <div class="hero-actions">
+        <a href="tel:+420000000000" class="btn btn-accent">Rezervovat termín</a>
+        <a href="#cenik" class="btn btn-outline">Zobrazit ceník</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="o-nas" class="section">
+    <div class="wrap o-nas-grid">
+      <img class="o-nas-img reveal" src="https://images.unsplash.com/photo-1771594836586-837aa05be563?w=600&q=70&auto=format&fit=crop" alt="Zakladatel barbershopu" loading="lazy">
+      <div class="o-nas-text reveal">
+        <p class="eyebrow">O nás</p>
+        <h2>Příběh, který začal u jiného řemesla</h2>
+        <p>Zakladatel Clean Cut, Marek Novotný, strávil deset let jako automechanik — a přesně odtamtud si přinesl smysl pro preciznost a poctivou práci rukama. Po přeškolení otevřel vlastní barbershop, kde spojuje řemeslnou pečlivost s příjemnou, nenucenou atmosférou.</p>
+        <ul class="o-nas-list">
+          <li>Individuální přístup ke každému klientovi</li>
+          <li>Klasické i moderní pánské střihy</li>
+          <li>Klidné prostředí bez fronty</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="cenik" class="section section-tint">
+    <div class="wrap">
+      <p class="eyebrow center">Ceník</p>
+      <h2 class="center">Naše služby</h2>
+      <p class="muted center intro-note">Ukázkový ceník — u reálného provozu doporučujeme částky upravit podle vlastní kalkulace.</p>
+      <div class="price-list">
+        <div class="price-row reveal"><span>Strojkový střih</span><span class="price-tag">320 Kč</span></div>
+        <div class="price-row reveal"><span>Klasický střih</span><span class="price-tag">650 Kč</span></div>
+        <div class="price-row reveal"><span>Střih &amp; vousy</span><span class="price-tag">850 Kč</span></div>
+        <div class="price-row reveal"><span>Střih, vousy &amp; horký ručník</span><span class="price-tag">900 Kč</span></div>
+        <div class="price-row reveal"><span>Jen úprava vousů</span><span class="price-tag">380 Kč</span></div>
+        <div class="price-row reveal"><span>Kompletní balíček Clean Cut</span><span class="price-tag">1 500 Kč</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rodina" class="section">
+    <div class="wrap rodina-grid">
+      <div class="rodina-text reveal">
+        <p class="eyebrow">Rodinná nabídka</p>
+        <h2>Otec &amp; syn</h2>
+        <p>Společné posezení otce se synem u prvního doopravdického střihu — hezký rituál, na který se dá vzpomínat. Nabídka platí pro syny do 12 let v doprovodu rodiče.</p>
+        <span class="price-tag price-tag-lg">950 Kč / dvojice</span>
+      </div>
+      <img class="rodina-img reveal" src="https://images.unsplash.com/photo-1521490683712-35a1cb235d1c?w=600&q=70&auto=format&fit=crop" alt="Chlapec při prvním střihu" loading="lazy">
+    </div>
+  </section>
+
+  <section id="poukazy" class="section section-dark">
+    <div class="wrap poukazy-inner reveal">
+      <p class="eyebrow eyebrow-light">Dárkové poukazy</p>
+      <h2 class="light">Darujte zážitek, ne jen věc</h2>
+      <p class="light-muted">Poukaz na libovolnou službu si můžete objednat online nebo přímo v salonu — ideální dárek pro partnera, tátu nebo kamaráda.</p>
+      <a href="#kontakt" class="btn btn-accent">Zjistit více</a>
+    </div>
+  </section>
+
+  <section id="kontakt" class="section">
+    <div class="wrap kontakt-grid">
+      <div class="kontakt-info reveal">
+        <p class="eyebrow">Kontakt</p>
+        <h2>Ukázkový kontakt</h2>
+        <p class="muted">Toto je vzorová stránka bez reálného provozu — kontaktní údaje jsou pouze ilustrační.</p>
+        <ul class="contact-list">
+          <li><span class="contact-label">Adresa</span><span>Ukázková 456, Praha</span></li>
+          <li><span class="contact-label">Telefon</span><span>+420 000 000 000</span></li>
+          <li><span class="contact-label">E-mail</span><span>info@cleancut.cz</span></li>
+          <li><span class="contact-label">Parkování</span><span>Volná místa přímo u salonu</span></li>
+        </ul>
+      </div>
+      <table class="hours-table reveal">
+        <tbody>
+          <tr><td>Pondělí–Pátek</td><td>9:00 – 19:00</td></tr>
+          <tr class="closed"><td>Sobota</td><td>Zavřeno</td></tr>
+          <tr class="closed"><td>Neděle</td><td>Zavřeno</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year"></span> Clean Cut Barbershop — ukázkový web.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
